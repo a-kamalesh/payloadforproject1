@@ -1,5 +1,5 @@
 
-# Payload Library for the [Packet Squirrel](https://hak5.org/products/packet-squirrel) by [Hak5](https://hak5.org)
+# Payload Library for the [Packet Squirrel](https://hak5.org/products/packet-squirrel)
 
 This repository contains payloads and extensions for the Hak5 Packet Squirrel and Hak5 Packet Squirrel Mark II.  Community developed payloads are listed and developers are encouraged to create pull requests to make changes to or submit new payloads.
 
@@ -264,4 +264,5 @@ Hak5 LLC products and technology are only available to BIS recognized license ex
 
 # Disclaimer
 Generally, payloads may execute commands on your device. As such, it is possible for a payload to damage your device. Payloads from this repository are provided AS-IS without warranty. While Hak5 makes a best effort to review payloads, there are no guarantees as to their effectiveness. As with any script, you are advised to proceed with caution.
+
 
